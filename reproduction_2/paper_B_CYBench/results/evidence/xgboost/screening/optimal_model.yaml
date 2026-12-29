@@ -1,0 +1,16 @@
+_target_: cybench.models.gradient_boosting_models.XGBoostModel
+name: xgboost
+framework: pandas
+n_estimators: 100
+max_depth: 4
+learning_rate: 0.2690183843401312
+subsample: 0.9251630875099626
+colsample_bytree: 0.8707140904713256
+colsample_bylevel: 0.9644691434724209
+min_child_weight: 10
+gamma: 0.716498311202
+reg_alpha: 1.6865437038611801
+reg_lambda: 3.0890065295625974e-06
+n_jobs: 1
+tree_method: auto
+verbosity: 0

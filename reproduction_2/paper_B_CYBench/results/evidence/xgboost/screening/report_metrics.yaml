@@ -1,0 +1,27 @@
+n_regions: 11
+n_years: 5
+n_samples: 42
+region_year:
+  r: -0.3319084683681046
+  r2: -0.3694196604568196
+  nrmse: 0.23315729401150526
+  r_res: -0.1835187981893499
+  r2_res: -0.5408419179726878
+spatial:
+  r_typical_year: -0.11374732219929866
+  r2_typical_year: -0.6155345466853004
+  n_slices_years: 5
+  r_aggregate: -0.1601344880146976
+  r2_aggregate: -0.3611412135472132
+temporal:
+  r_typical_region: -0.5042941207934104
+  r2_typical_region: -0.36652239429697453
+  n_slices_regions: 8
+  r_aggregate: -0.7385149968020444
+  r2_aggregate: -0.8471712009516335
+anomaly:
+  r_typical_region: -0.5042941207934104
+  r2_typical_region: -0.3665223942969744
+  r_pooled: -0.1835187981893499
+  r2_pooled: -0.5408419179726878
+n_train: 84

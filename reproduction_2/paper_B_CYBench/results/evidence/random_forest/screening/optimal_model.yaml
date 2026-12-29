@@ -1,0 +1,11 @@
+_target_: cybench.models.sklearn_models.RandomForest
+name: random_forest
+framework: pandas
+n_estimators: 450
+max_depth: 18
+min_samples_split: 3
+min_samples_leaf: 1
+max_features: 0.5
+bootstrap: true
+max_samples: 0.9
+n_jobs: 1

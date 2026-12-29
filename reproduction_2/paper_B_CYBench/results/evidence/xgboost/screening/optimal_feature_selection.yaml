@@ -1,0 +1,4 @@
+name: mrmr
+mrmr_method: FCD
+k: 130
+max_column_nan_rate: 0.05
