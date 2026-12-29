@@ -1,0 +1,4 @@
+[submodule "reproduction_2/paper_B_CYBench/AgML-CY-Bench-Modeling"]
+	path = reproduction_2/paper_B_CYBench/AgML-CY-Bench-Modeling
+	url = https://github.com/raisuuuu2023/AgML-CY-Bench-Modeling.git
+	branch = main
