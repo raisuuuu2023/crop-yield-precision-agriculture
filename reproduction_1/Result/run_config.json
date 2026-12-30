@@ -1,0 +1,40 @@
+{
+  "paper_id": "P07",
+  "seed": 42,
+  "date_window": [
+    20241201,
+    20250228
+  ],
+  "fields_in_source": [
+    "Field1",
+    "Field2",
+    "Field3",
+    "Field4",
+    "Field5",
+    "Field6",
+    "Field7",
+    "Field8"
+  ],
+  "test_fields": [
+    "Field1",
+    "Field2",
+    "Field3",
+    "Field4",
+    "Field5",
+    "Field6",
+    "Field7"
+  ],
+  "field8_used_as_training_only": true,
+  "features": "10 mean Sentinel-2 bands (source indices 2-11) plus NDVI, EVI, NDWI, MSI, RE-NDVI; temperature omitted because public authors' data_util.py returns empty temperature mapping",
+  "patch": {
+    "size": 32,
+    "stride": 16,
+    "valid_nonzero_fraction": 0.6
+  },
+  "models": [
+    "LR-Indices OLS (five indices, as described in paper)",
+    "linear_repo_torch (public code routine; 15 band/index features plus a zero temperature column)",
+    "XGBoost (public code defaults, 800 rounds, early stopping 80)"
+  ],
+  "implementation_note": "CPU reimplementation of public preprocessing; CNN-LSTM, frozen ViT and ViT-LSTM not rerun. The code-style linear/XGBoost use the held-out field for early stopping as in the public script; this means reported test metrics are not fully independent."
+}
