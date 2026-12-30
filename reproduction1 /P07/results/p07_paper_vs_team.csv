@@ -1,0 +1,6 @@
+model,paper_rmse_mean_t_per_ha,paper_rmse_sd_t_per_ha,team_rerun_rmse_mean_t_per_ha,team_rerun_rmse_sd_t_per_ha,paper_mae_mean_t_per_ha,paper_mae_sd_t_per_ha,team_rerun_mae_mean_t_per_ha,team_rerun_mae_sd_t_per_ha,notes
+XGBoost,0.288,0.265,0.291797,0.262731,0.286,0.265,0.288305,0.262800,"7 folds; public repo code path skips Field8; XGBoost 3.5.0; tuning off; see audit"
+LR-Indices,0.223,0.144,,,,0.202,0.145,,,"Not rerun by Team 7 in this package"
+Frozen ViT,0.219,0.156,,,,0.197,0.153,,,"Not rerun by Team 7 in this package"
+CNN-LSTM,0.088,0.110,,,,0.083,0.110,,,"Not rerun by Team 7 in this package"
+ViT-LSTM,0.022,0.021,,,,0.019,0.019,,,"Not rerun by Team 7 in this package"
