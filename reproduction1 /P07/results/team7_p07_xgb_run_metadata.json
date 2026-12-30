@@ -1,0 +1,41 @@
+{
+  "summary_mean_and_sample_sd": {
+    "rmse_t_per_ha": {
+      "mean": 0.2917974351106519,
+      "std": 0.26273137432343396
+    },
+    "mae_t_per_ha": {
+      "mean": 0.2883049777176763,
+      "std": 0.26280046834908155
+    }
+  },
+  "run_metadata": {
+    "source_repository": "https://github.com/jahnical/yield-pred-models-comp",
+    "source_archive_commit": "8f72f8f93f043c42cf2737f2cec6abb754241a8b",
+    "python": "3.12.16",
+    "xgboost": "3.5.0",
+    "data_metadata_csv": "/workspace/scratch/f9611be8c758/P07_Team7_Submission_Package/upstream/Yield_GEE_S2_ByField/field_images_grouped.csv",
+    "metadata_rows_total": 168,
+    "metadata_unique_fields": 8,
+    "metadata_rows_after_authors_date_filter": 80,
+    "fields_evaluated": [
+      "Field1",
+      "Field2",
+      "Field3",
+      "Field4",
+      "Field5",
+      "Field6",
+      "Field7"
+    ],
+    "fold_count": 7,
+    "preparation_seconds": 1.2903811931610107,
+    "parameters": "P07 upstream BASE_PARAMS; tuning disabled; 800 rounds; early stopping 80",
+    "validation_note": "The public main.py passes the held-out field as validation for early stopping and reporting. This run follows that public code path.",
+    "upstream_observed_behavior": [
+      "Field8 is explicitly skipped in get_data_splits, leaving seven held-out folds; Field8 remains in training for other folds.",
+      "_load_field_temps returns an empty mapping unconditionally (`if temp_df is None or True`), so MODIS LST values do not enter model features.",
+      "SOC rasters are included in the repository but are not used by this data utility.",
+      "The utility reads 10 Sentinel bands (rasterio indices 2\u201311), not all 13 described in the paper."
+    ]
+  }
+}
