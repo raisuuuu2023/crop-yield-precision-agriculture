@@ -1,0 +1,7 @@
+item,path,observed_count,description,verification_note
+Sentinel-2 metadata,upstream/Yield_GEE_S2_ByField/field_images_grouped.csv,168 rows; 8 field IDs; 21 rows per field,"filename,start_date,end_date,yield,field_name",Date filter in released code leaves 80 rows across 8 fields
+Sentinel-2 rasters,upstream/Yield_GEE_S2_ByField/,168 TIFF files,"Field/time-window GeoTIFF inputs","Released loader reads rasterio bands 2-11 (10 bands)
+Temperature metadata,upstream/Yield_GEE_TEMP_ByField/field_temps.csv,72 rows; 8 field IDs,"temperature file/time-window metadata","LST loader in data_util.py returns empty dict unconditionally
+Temperature rasters,upstream/Yield_GEE_TEMP_ByField/,72 TIFF files,"MODIS LST inputs","Present in repository but not fed into model by released loader
+Soil rasters,upstream/Yield_GEE_SoilOrg/,8 TIFF files,"soil organic carbon rasters","Present in repository but not used by released data utility
+Paper result files,upstream/metrics_*.csv,5 CSV files,"upstream precomputed metrics for model families","Keep separate from fresh Team 7 rerun"

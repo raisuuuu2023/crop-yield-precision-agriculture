@@ -1,0 +1,16 @@
+Xtr shape: (276, 16), ytr shape: (276,), X_te shape: (14, 16), y_te shape: (14,)
+Xtr shape: (276, 16), ytr shape: (276,), X_te shape: (14, 16), y_te shape: (14,)
+Xtr shape: (213, 16), ytr shape: (213,), X_te shape: (77, 16), y_te shape: (77,)
+Xtr shape: (227, 16), ytr shape: (227,), X_te shape: (63, 16), y_te shape: (63,)
+Xtr shape: (234, 16), ytr shape: (234,), X_te shape: (56, 16), y_te shape: (56,)
+Xtr shape: (262, 16), ytr shape: (262,), X_te shape: (28, 16), y_te shape: (28,)
+Xtr shape: (276, 16), ytr shape: (276,), X_te shape: (14, 16), y_te shape: (14,)
+fold=1 field=Field1 train_rows=276 test_rows=14 rmse=0.410002 mae=0.398915 best_iteration=109 train_seconds=15.23
+fold=2 field=Field2 train_rows=276 test_rows=14 rmse=0.009411 mae=0.007659 best_iteration=0 train_seconds=2.13
+fold=3 field=Field3 train_rows=213 test_rows=77 rmse=0.406271 mae=0.406083 best_iteration=0 train_seconds=3.13
+fold=4 field=Field4 train_rows=227 test_rows=63 rmse=0.772947 mae=0.770808 best_iteration=10 train_seconds=2.80
+fold=5 field=Field5 train_rows=234 test_rows=56 rmse=0.132917 mae=0.131886 best_iteration=0 train_seconds=3.78
+fold=6 field=Field6 train_rows=262 test_rows=28 rmse=0.237541 mae=0.237267 best_iteration=0 train_seconds=15.61
+fold=7 field=Field7 train_rows=276 test_rows=14 rmse=0.073494 mae=0.065517 best_iteration=7 train_seconds=0.62
+summary_mean_and_sample_sd={"mae_t_per_ha": {"mean": 0.2883049777176763, "std": 0.26280046834908155}, "rmse_t_per_ha": {"mean": 0.2917974351106519, "std": 0.26273137432343396}}
+wrote reproductions/P07/results/team7_p07_xgb_fold_metrics.csv and reproductions/P07/results/team7_p07_xgb_predictions.csv
