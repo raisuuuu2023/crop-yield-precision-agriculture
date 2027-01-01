@@ -1,0 +1,139 @@
+[2026-12-29 17:20:45,633][__main__][INFO] - === Create Datasets ===
+[2026-12-29 17:20:45,635][__main__][INFO] - Normalizer fit years (screening train+val): [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]
+[2026-12-29 17:20:45,643][cybench.datasets.data_factory][INFO] - Removed 3/129 yield samples for maize/NL due to quality flags (flag_yield_outlier).
+[2026-12-29 17:20:46,221][cybench.datasets.data_factory][INFO] - Fitting normalizer on years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015] (excluding screening test block)
+[2026-12-29 17:20:46,259][__main__][INFO] - Dataset years: [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020]
+[2026-12-29 17:20:46,259][__main__][INFO] - Prediction horizon (end_of_sequence): eos → tag eos
+[2026-12-29 17:20:46,260][__main__][INFO] - Screening split | train=[2008, 2009, 2010, 2011, 2012, 2013] | val=[2014, 2015] (HPO) | test=[2016, 2017, 2018, 2019, 2020] (held out)
+[2026-12-29 17:20:46,260][__main__][INFO] - == Split Test: [2016, 2017, 2018, 2019, 2020] ==
+[2026-12-29 17:20:46,278][cybench.util.optuna_hyper_opt][INFO] - Starting Optuna optimization: maize_NL_random_forest_screening_eos_20261229_172045_2016_2017_2018_2019_2020
+[2026-12-29 17:20:46,575][cybench.util.optuna_hyper_opt][INFO] - No previous study found: maize_NL_random_forest_screening_eos_20261229_172045_2016_2017_2018_2019_2019 (derived from maize_NL_random_forest_screening_eos_20261229_172045_2016_2017_2018_2019_2020)
+[2026-12-29 17:20:46,729][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:47,048][cybench.util.optuna_hyper_opt][INFO] - Trial 0: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:47,058][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:47,152][cybench.util.optuna_hyper_opt][INFO] - Trial 0 finished | val MSE=3.8491 | E*=None
+[2026-12-29 17:20:47,216][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:47,354][cybench.util.optuna_hyper_opt][INFO] - Trial 1: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:47,360][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:47,462][cybench.util.optuna_hyper_opt][INFO] - Trial 1 finished | val MSE=3.9859 | E*=None
+[2026-12-29 17:20:47,521][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:47,900][cybench.util.optuna_hyper_opt][INFO] - Trial 2: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:47,901][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:48,083][cybench.util.optuna_hyper_opt][INFO] - Trial 2 finished | val MSE=3.7015 | E*=None
+[2026-12-29 17:20:48,142][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:48,578][cybench.util.optuna_hyper_opt][INFO] - Trial 3: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:48,579][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:48,749][cybench.util.optuna_hyper_opt][INFO] - Trial 3 finished | val MSE=3.2796 | E*=None
+[2026-12-29 17:20:48,805][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:49,483][cybench.util.optuna_hyper_opt][INFO] - Trial 4: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:49,484][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:49,577][cybench.util.optuna_hyper_opt][INFO] - Trial 4 finished | val MSE=3.0106 | E*=None
+[2026-12-29 17:20:49,632][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:50,132][cybench.util.optuna_hyper_opt][INFO] - Trial 5: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:50,133][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:50,364][cybench.util.optuna_hyper_opt][INFO] - Trial 5 finished | val MSE=2.9805 | E*=None
+[2026-12-29 17:20:50,418][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:51,094][cybench.util.optuna_hyper_opt][INFO] - Trial 6: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:51,095][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:51,143][cybench.util.optuna_hyper_opt][INFO] - Trial 6 finished | val MSE=3.2735 | E*=None
+[2026-12-29 17:20:51,197][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:51,740][cybench.util.optuna_hyper_opt][INFO] - Trial 7: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:51,741][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:51,860][cybench.util.optuna_hyper_opt][INFO] - Trial 7 finished | val MSE=3.0075 | E*=None
+[2026-12-29 17:20:51,914][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:52,693][cybench.util.optuna_hyper_opt][INFO] - Trial 8: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:52,694][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:53,386][cybench.util.optuna_hyper_opt][INFO] - Trial 8 finished | val MSE=3.0910 | E*=None
+[2026-12-29 17:20:53,439][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:53,872][cybench.util.optuna_hyper_opt][INFO] - Trial 9: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:53,873][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:53,954][cybench.util.optuna_hyper_opt][INFO] - Trial 9 finished | val MSE=3.4211 | E*=None
+[2026-12-29 17:20:54,009][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:54,219][cybench.util.optuna_hyper_opt][INFO] - Trial 10: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:54,222][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:54,444][cybench.util.optuna_hyper_opt][INFO] - Trial 10 finished | val MSE=3.7049 | E*=None
+[2026-12-29 17:20:54,498][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:54,822][cybench.util.optuna_hyper_opt][INFO] - Trial 11: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:54,822][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:55,046][cybench.util.optuna_hyper_opt][INFO] - Trial 11 finished | val MSE=3.3486 | E*=None
+[2026-12-29 17:20:55,101][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:55,575][cybench.util.optuna_hyper_opt][INFO] - Trial 12: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:55,576][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:55,669][cybench.util.optuna_hyper_opt][INFO] - Trial 12 finished | val MSE=3.4173 | E*=None
+[2026-12-29 17:20:55,781][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:56,066][cybench.util.optuna_hyper_opt][INFO] - Trial 13: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:56,067][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:56,144][cybench.util.optuna_hyper_opt][INFO] - Trial 13 finished | val MSE=3.6647 | E*=None
+[2026-12-29 17:20:56,198][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:56,511][cybench.util.optuna_hyper_opt][INFO] - Trial 14: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:56,511][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:56,632][cybench.util.optuna_hyper_opt][INFO] - Trial 14 finished | val MSE=3.5110 | E*=None
+[2026-12-29 17:20:56,686][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:57,023][cybench.util.optuna_hyper_opt][INFO] - Trial 15: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:57,024][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:57,089][cybench.util.optuna_hyper_opt][INFO] - Trial 15 finished | val MSE=3.7193 | E*=None
+[2026-12-29 17:20:57,143][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:57,440][cybench.util.optuna_hyper_opt][INFO] - Trial 16: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:57,441][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:57,664][cybench.util.optuna_hyper_opt][INFO] - Trial 16 finished | val MSE=3.7532 | E*=None
+[2026-12-29 17:20:57,720][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:58,124][cybench.util.optuna_hyper_opt][INFO] - Trial 17: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:58,125][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:58,280][cybench.util.optuna_hyper_opt][INFO] - Trial 17 finished | val MSE=3.2127 | E*=None
+[2026-12-29 17:20:58,333][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:58,976][cybench.util.optuna_hyper_opt][INFO] - Trial 18: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:58,977][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:59,222][cybench.util.optuna_hyper_opt][INFO] - Trial 18 finished | val MSE=3.1497 | E*=None
+[2026-12-29 17:20:59,275][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:20:59,474][cybench.util.optuna_hyper_opt][INFO] - Trial 19: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:20:59,475][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:20:59,509][cybench.util.optuna_hyper_opt][INFO] - Trial 19 finished | val MSE=3.8250 | E*=None
+[2026-12-29 17:20:59,569][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:00,248][cybench.util.optuna_hyper_opt][INFO] - Trial 20: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:21:00,249][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:00,285][cybench.util.optuna_hyper_opt][INFO] - Trial 20 finished | val MSE=3.2702 | E*=None
+[2026-12-29 17:21:00,339][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:00,640][cybench.util.optuna_hyper_opt][INFO] - Trial 21: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:21:00,641][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:00,791][cybench.util.optuna_hyper_opt][INFO] - Trial 21 finished | val MSE=3.4303 | E*=None
+[2026-12-29 17:21:00,893][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:01,377][cybench.util.optuna_hyper_opt][INFO] - Trial 22: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:21:01,378][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:01,539][cybench.util.optuna_hyper_opt][INFO] - Trial 22 finished | val MSE=3.2338 | E*=None
+[2026-12-29 17:21:01,666][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:02,255][cybench.util.optuna_hyper_opt][INFO] - Trial 23: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:21:02,256][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:02,503][cybench.util.optuna_hyper_opt][INFO] - Trial 23 finished | val MSE=2.9464 | E*=None
+[2026-12-29 17:21:02,561][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:02,755][cybench.util.optuna_hyper_opt][INFO] - Trial 24: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:21:02,756][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:02,864][cybench.util.optuna_hyper_opt][INFO] - Trial 24 finished | val MSE=3.7596 | E*=None
+[2026-12-29 17:21:02,920][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:03,489][cybench.util.optuna_hyper_opt][INFO] - Trial 25: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:21:03,490][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:03,752][cybench.util.optuna_hyper_opt][INFO] - Trial 25 finished | val MSE=2.9956 | E*=None
+[2026-12-29 17:21:03,808][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:04,332][cybench.util.optuna_hyper_opt][INFO] - Trial 26: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:21:04,333][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:04,597][cybench.util.optuna_hyper_opt][INFO] - Trial 26 finished | val MSE=2.9795 | E*=None
+[2026-12-29 17:21:04,654][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:04,865][cybench.util.optuna_hyper_opt][INFO] - Trial 27: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:21:04,866][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:05,061][cybench.util.optuna_hyper_opt][INFO] - Trial 27 finished | val MSE=3.7752 | E*=None
+[2026-12-29 17:21:05,149][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:05,637][cybench.util.optuna_hyper_opt][INFO] - Trial 28: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:21:05,638][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:05,935][cybench.util.optuna_hyper_opt][INFO] - Trial 28 finished | val MSE=2.8935 | E*=None
+[2026-12-29 17:21:05,993][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:06,342][cybench.util.optuna_hyper_opt][INFO] - Trial 29: training random_forest for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:21:06,343][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:06,621][cybench.util.optuna_hyper_opt][INFO] - Trial 29 finished | val MSE=3.2717 | E*=None
+[2026-12-29 17:21:06,627][cybench.util.optuna_hyper_opt][INFO] - Optimization finished. Best trial: {'model.n_estimators': 450, 'model.max_depth': 18, 'model.min_samples_split': 3, 'model.min_samples_leaf': 1, 'model.max_features': 0.5, 'model.max_samples': 0.9, 'feature_selection.k': 60}
+[2026-12-29 17:21:06,638][cybench.util.optuna_hyper_opt][INFO] - Optimal feature selection saved to: /Users/raisa/Documents/crop-yield-precision-agriculture/reproduction_2/paper_B_CYBench/output/maize_NL_random_forest_screening_mrmr/maize_NL_random_forest_screening_eos_20261229_172045/2016_2017_2018_2019_2020/optimal_feature_selection.yaml
+[2026-12-29 17:21:06,639][cybench.util.optuna_hyper_opt][INFO] - Optimal model config saved to: /Users/raisa/Documents/crop-yield-precision-agriculture/reproduction_2/paper_B_CYBench/output/maize_NL_random_forest_screening_mrmr/maize_NL_random_forest_screening_eos_20261229_172045/2016_2017_2018_2019_2020/optimal_model.yaml
+[2026-12-29 17:21:06,653][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:21:07,103][__main__][INFO] - Final mRMR at origin | k=60 | selected 60 features | train years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]
+[2026-12-29 17:21:07,103][__main__][INFO] - Train final model on 84 datapoints (years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015])
+[2026-12-29 17:21:07,104][cybench.models.sklearn_models][INFO] - Initialized random_forest
+[2026-12-29 17:21:07,475][__main__][INFO] - Split [2016, 2017, 2018, 2019, 2020] (seed 42) finished with metrics: {'normalized_rmse': 24.9357, 'mse': 7.5562, 'mape': 0.2413, 'r2': -0.5663}
+[2026-12-29 17:21:07,475][__main__][INFO] - Split [2016, 2017, 2018, 2019, 2020] (seed 42) report metrics: region-year r=-0.33 R²=-0.57 NRMSE=0.25 | spatial r(med/yr)=-0.05 agg r=-0.36 | temporal r(med/reg)=-0.65 agg r=-0.85 | anomaly r(med/reg)=-0.65 pooled r=-0.18

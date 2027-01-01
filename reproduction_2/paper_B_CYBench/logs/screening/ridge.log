@@ -1,0 +1,139 @@
+[2026-12-29 16:09:44,378][__main__][INFO] - === Create Datasets ===
+[2026-12-29 16:09:44,380][__main__][INFO] - Normalizer fit years (screening train+val): [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]
+[2026-12-29 16:09:44,388][cybench.datasets.data_factory][INFO] - Removed 3/129 yield samples for maize/NL due to quality flags (flag_yield_outlier).
+[2026-12-29 16:09:44,981][cybench.datasets.data_factory][INFO] - Fitting normalizer on years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015] (excluding screening test block)
+[2026-12-29 16:09:45,018][__main__][INFO] - Dataset years: [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020]
+[2026-12-29 16:09:45,018][__main__][INFO] - Prediction horizon (end_of_sequence): eos → tag eos
+[2026-12-29 16:09:45,018][__main__][INFO] - Screening split | train=[2008, 2009, 2010, 2011, 2012, 2013] | val=[2014, 2015] (HPO) | test=[2016, 2017, 2018, 2019, 2020] (held out)
+[2026-12-29 16:09:45,019][__main__][INFO] - == Split Test: [2016, 2017, 2018, 2019, 2020] ==
+[2026-12-29 16:09:45,039][cybench.util.optuna_hyper_opt][INFO] - Starting Optuna optimization: maize_NL_ridge_screening_eos_20261229_160944_2016_2017_2018_2019_2020
+[2026-12-29 16:09:46,636][cybench.util.optuna_hyper_opt][INFO] - No previous study found: maize_NL_ridge_screening_eos_20261229_160944_2016_2017_2018_2019_2019 (derived from maize_NL_ridge_screening_eos_20261229_160944_2016_2017_2018_2019_2020)
+[2026-12-29 16:09:46,791][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:47,561][cybench.util.optuna_hyper_opt][INFO] - Trial 0: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:47,565][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:47,596][cybench.util.optuna_hyper_opt][INFO] - Trial 0 finished | val MSE=11.3690 | E*=None
+[2026-12-29 16:09:47,762][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:48,356][cybench.util.optuna_hyper_opt][INFO] - Trial 1: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:48,357][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:48,362][cybench.util.optuna_hyper_opt][INFO] - Trial 1 finished | val MSE=12.3777 | E*=None
+[2026-12-29 16:09:48,412][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:48,716][cybench.util.optuna_hyper_opt][INFO] - Trial 2: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:48,717][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:48,723][cybench.util.optuna_hyper_opt][INFO] - Trial 2 finished | val MSE=3.4271 | E*=None
+[2026-12-29 16:09:48,842][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:49,567][cybench.util.optuna_hyper_opt][INFO] - Trial 3: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:49,568][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:49,577][cybench.util.optuna_hyper_opt][INFO] - Trial 3 finished | val MSE=35.8838 | E*=None
+[2026-12-29 16:09:49,632][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:50,284][cybench.util.optuna_hyper_opt][INFO] - Trial 4: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:50,285][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:50,291][cybench.util.optuna_hyper_opt][INFO] - Trial 4 finished | val MSE=95.9543 | E*=None
+[2026-12-29 16:09:50,386][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:51,097][cybench.util.optuna_hyper_opt][INFO] - Trial 5: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:51,098][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:51,107][cybench.util.optuna_hyper_opt][INFO] - Trial 5 finished | val MSE=11.3702 | E*=None
+[2026-12-29 16:09:51,183][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:51,519][cybench.util.optuna_hyper_opt][INFO] - Trial 6: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:51,520][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:51,523][cybench.util.optuna_hyper_opt][INFO] - Trial 6 finished | val MSE=4.4046 | E*=None
+[2026-12-29 16:09:51,630][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:51,922][cybench.util.optuna_hyper_opt][INFO] - Trial 7: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:51,923][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:51,926][cybench.util.optuna_hyper_opt][INFO] - Trial 7 finished | val MSE=3.4271 | E*=None
+[2026-12-29 16:09:51,977][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:52,493][cybench.util.optuna_hyper_opt][INFO] - Trial 8: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:52,494][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:52,498][cybench.util.optuna_hyper_opt][INFO] - Trial 8 finished | val MSE=894.2824 | E*=None
+[2026-12-29 16:09:52,548][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:52,965][cybench.util.optuna_hyper_opt][INFO] - Trial 9: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:52,966][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:52,969][cybench.util.optuna_hyper_opt][INFO] - Trial 9 finished | val MSE=15.1700 | E*=None
+[2026-12-29 16:09:53,019][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:53,307][cybench.util.optuna_hyper_opt][INFO] - Trial 10: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:53,307][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:53,311][cybench.util.optuna_hyper_opt][INFO] - Trial 10 finished | val MSE=3.3548 | E*=None
+[2026-12-29 16:09:53,361][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:53,815][cybench.util.optuna_hyper_opt][INFO] - Trial 11: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:53,816][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:53,825][cybench.util.optuna_hyper_opt][INFO] - Trial 11 finished | val MSE=92.7228 | E*=None
+[2026-12-29 16:09:53,982][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:54,612][cybench.util.optuna_hyper_opt][INFO] - Trial 12: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:54,613][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:54,619][cybench.util.optuna_hyper_opt][INFO] - Trial 12 finished | val MSE=77.0384 | E*=None
+[2026-12-29 16:09:54,674][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:55,234][cybench.util.optuna_hyper_opt][INFO] - Trial 13: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:55,234][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:55,239][cybench.util.optuna_hyper_opt][INFO] - Trial 13 finished | val MSE=895.4100 | E*=None
+[2026-12-29 16:09:55,290][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:55,389][cybench.util.optuna_hyper_opt][INFO] - Trial 14: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:55,390][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:55,393][cybench.util.optuna_hyper_opt][INFO] - Trial 14 finished | val MSE=3.0785 | E*=None
+[2026-12-29 16:09:55,457][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:55,750][cybench.util.optuna_hyper_opt][INFO] - Trial 15: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:55,751][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:55,754][cybench.util.optuna_hyper_opt][INFO] - Trial 15 finished | val MSE=3.3612 | E*=None
+[2026-12-29 16:09:55,803][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:56,517][cybench.util.optuna_hyper_opt][INFO] - Trial 16: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:56,518][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:56,528][cybench.util.optuna_hyper_opt][INFO] - Trial 16 finished | val MSE=11.3702 | E*=None
+[2026-12-29 16:09:56,732][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:57,431][cybench.util.optuna_hyper_opt][INFO] - Trial 17: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:57,432][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:57,438][cybench.util.optuna_hyper_opt][INFO] - Trial 17 finished | val MSE=3.5525 | E*=None
+[2026-12-29 16:09:57,496][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:57,667][cybench.util.optuna_hyper_opt][INFO] - Trial 18: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:57,668][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:57,671][cybench.util.optuna_hyper_opt][INFO] - Trial 18 finished | val MSE=4.2984 | E*=None
+[2026-12-29 16:09:57,763][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:58,235][cybench.util.optuna_hyper_opt][INFO] - Trial 19: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:58,236][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:58,241][cybench.util.optuna_hyper_opt][INFO] - Trial 19 finished | val MSE=6.7478 | E*=None
+[2026-12-29 16:09:58,290][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:58,828][cybench.util.optuna_hyper_opt][INFO] - Trial 20: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:58,828][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:58,833][cybench.util.optuna_hyper_opt][INFO] - Trial 20 finished | val MSE=895.4100 | E*=None
+[2026-12-29 16:09:58,883][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:09:59,619][cybench.util.optuna_hyper_opt][INFO] - Trial 21: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:09:59,621][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:09:59,629][cybench.util.optuna_hyper_opt][INFO] - Trial 21 finished | val MSE=25.6615 | E*=None
+[2026-12-29 16:09:59,859][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:10:00,515][cybench.util.optuna_hyper_opt][INFO] - Trial 22: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:10:00,516][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:10:00,522][cybench.util.optuna_hyper_opt][INFO] - Trial 22 finished | val MSE=61.9316 | E*=None
+[2026-12-29 16:10:00,573][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:10:01,053][cybench.util.optuna_hyper_opt][INFO] - Trial 23: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:10:01,054][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:10:01,059][cybench.util.optuna_hyper_opt][INFO] - Trial 23 finished | val MSE=894.2824 | E*=None
+[2026-12-29 16:10:01,111][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:10:01,448][cybench.util.optuna_hyper_opt][INFO] - Trial 24: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:10:01,449][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:10:01,452][cybench.util.optuna_hyper_opt][INFO] - Trial 24 finished | val MSE=3.4112 | E*=None
+[2026-12-29 16:10:01,504][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:10:01,601][cybench.util.optuna_hyper_opt][INFO] - Trial 25: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:10:01,603][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:10:01,608][cybench.util.optuna_hyper_opt][INFO] - Trial 25 finished | val MSE=3.0019 | E*=None
+[2026-12-29 16:10:01,722][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:10:01,940][cybench.util.optuna_hyper_opt][INFO] - Trial 26: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:10:01,941][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:10:01,943][cybench.util.optuna_hyper_opt][INFO] - Trial 26 finished | val MSE=3.4739 | E*=None
+[2026-12-29 16:10:02,073][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:10:02,181][cybench.util.optuna_hyper_opt][INFO] - Trial 27: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:10:02,182][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:10:02,186][cybench.util.optuna_hyper_opt][INFO] - Trial 27 finished | val MSE=3.0733 | E*=None
+[2026-12-29 16:10:02,245][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:10:02,351][cybench.util.optuna_hyper_opt][INFO] - Trial 28: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:10:02,352][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:10:02,355][cybench.util.optuna_hyper_opt][INFO] - Trial 28 finished | val MSE=3.0765 | E*=None
+[2026-12-29 16:10:02,457][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:10:02,550][cybench.util.optuna_hyper_opt][INFO] - Trial 29: training ridge for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 16:10:02,550][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:10:02,553][cybench.util.optuna_hyper_opt][INFO] - Trial 29 finished | val MSE=3.0283 | E*=None
+[2026-12-29 16:10:02,564][cybench.util.optuna_hyper_opt][INFO] - Optimization finished. Best trial: {'model.alpha': 1.6773134366153961, 'feature_selection.k': 10}
+[2026-12-29 16:10:02,584][cybench.util.optuna_hyper_opt][INFO] - Optimal feature selection saved to: /Users/raisa/Documents/crop-yield-precision-agriculture/reproduction_2/paper_B_CYBench/output/maize_NL_ridge_screening_mrmr/maize_NL_ridge_screening_eos_20261229_160944/2016_2017_2018_2019_2020/optimal_feature_selection.yaml
+[2026-12-29 16:10:02,584][cybench.util.optuna_hyper_opt][INFO] - Optimal model config saved to: /Users/raisa/Documents/crop-yield-precision-agriculture/reproduction_2/paper_B_CYBench/output/maize_NL_ridge_screening_mrmr/maize_NL_ridge_screening_eos_20261229_160944/2016_2017_2018_2019_2020/optimal_model.yaml
+[2026-12-29 16:10:02,608][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:10:02,702][__main__][INFO] - Final mRMR at origin | k=10 | selected 10 features | train years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]
+[2026-12-29 16:10:02,702][__main__][INFO] - Train final model on 84 datapoints (years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015])
+[2026-12-29 16:10:02,703][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:10:02,714][__main__][INFO] - Split [2016, 2017, 2018, 2019, 2020] (seed 42) finished with metrics: {'normalized_rmse': 26.6617, 'mse': 8.6385, 'mape': 0.2492, 'r2': -0.7907}
+[2026-12-29 16:10:02,714][__main__][INFO] - Split [2016, 2017, 2018, 2019, 2020] (seed 42) report metrics: region-year r=-0.06 R²=-0.79 NRMSE=0.27 | spatial r(med/yr)=0.42 agg r=-0.23 | temporal r(med/reg)=0.35 agg r=-0.21 | anomaly r(med/reg)=0.35 pooled r=-0.03

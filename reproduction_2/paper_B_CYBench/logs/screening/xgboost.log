@@ -1,0 +1,139 @@
+[2026-12-29 17:37:25,534][__main__][INFO] - === Create Datasets ===
+[2026-12-29 17:37:25,537][__main__][INFO] - Normalizer fit years (screening train+val): [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]
+[2026-12-29 17:37:25,545][cybench.datasets.data_factory][INFO] - Removed 3/129 yield samples for maize/NL due to quality flags (flag_yield_outlier).
+[2026-12-29 17:37:26,137][cybench.datasets.data_factory][INFO] - Fitting normalizer on years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015] (excluding screening test block)
+[2026-12-29 17:37:26,246][__main__][INFO] - Dataset years: [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020]
+[2026-12-29 17:37:26,246][__main__][INFO] - Prediction horizon (end_of_sequence): eos → tag eos
+[2026-12-29 17:37:26,247][__main__][INFO] - Screening split | train=[2008, 2009, 2010, 2011, 2012, 2013] | val=[2014, 2015] (HPO) | test=[2016, 2017, 2018, 2019, 2020] (held out)
+[2026-12-29 17:37:26,247][__main__][INFO] - == Split Test: [2016, 2017, 2018, 2019, 2020] ==
+[2026-12-29 17:37:26,266][cybench.util.optuna_hyper_opt][INFO] - Starting Optuna optimization: maize_NL_xgboost_screening_eos_20261229_173725_2016_2017_2018_2019_2020
+[2026-12-29 17:37:26,547][cybench.util.optuna_hyper_opt][INFO] - No previous study found: maize_NL_xgboost_screening_eos_20261229_173725_2016_2017_2018_2019_2019 (derived from maize_NL_xgboost_screening_eos_20261229_173725_2016_2017_2018_2019_2020)
+[2026-12-29 17:37:26,723][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:26,792][cybench.util.optuna_hyper_opt][INFO] - Trial 0: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:26,849][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:26,878][cybench.util.optuna_hyper_opt][INFO] - Trial 0 finished | val MSE=4.1472 | E*=None
+[2026-12-29 17:37:26,939][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:27,124][cybench.util.optuna_hyper_opt][INFO] - Trial 1: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:27,126][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:27,196][cybench.util.optuna_hyper_opt][INFO] - Trial 1 finished | val MSE=3.8645 | E*=None
+[2026-12-29 17:37:27,261][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:27,329][cybench.util.optuna_hyper_opt][INFO] - Trial 2: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:27,330][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:27,351][cybench.util.optuna_hyper_opt][INFO] - Trial 2 finished | val MSE=3.7449 | E*=None
+[2026-12-29 17:37:27,413][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:28,037][cybench.util.optuna_hyper_opt][INFO] - Trial 3: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:28,038][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:28,217][cybench.util.optuna_hyper_opt][INFO] - Trial 3 finished | val MSE=3.3166 | E*=None
+[2026-12-29 17:37:28,274][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:28,736][cybench.util.optuna_hyper_opt][INFO] - Trial 4: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:28,737][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:28,848][cybench.util.optuna_hyper_opt][INFO] - Trial 4 finished | val MSE=3.2641 | E*=None
+[2026-12-29 17:37:28,910][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:29,397][cybench.util.optuna_hyper_opt][INFO] - Trial 5: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:29,398][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:29,543][cybench.util.optuna_hyper_opt][INFO] - Trial 5 finished | val MSE=3.0971 | E*=None
+[2026-12-29 17:37:29,603][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:30,156][cybench.util.optuna_hyper_opt][INFO] - Trial 6: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:30,158][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:30,233][cybench.util.optuna_hyper_opt][INFO] - Trial 6 finished | val MSE=3.2196 | E*=None
+[2026-12-29 17:37:30,293][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:30,784][cybench.util.optuna_hyper_opt][INFO] - Trial 7: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:30,785][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:30,851][cybench.util.optuna_hyper_opt][INFO] - Trial 7 finished | val MSE=3.2791 | E*=None
+[2026-12-29 17:37:30,908][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:30,973][cybench.util.optuna_hyper_opt][INFO] - Trial 8: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:30,974][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:31,019][cybench.util.optuna_hyper_opt][INFO] - Trial 8 finished | val MSE=3.9110 | E*=None
+[2026-12-29 17:37:31,173][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:31,299][cybench.util.optuna_hyper_opt][INFO] - Trial 9: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:31,300][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:31,312][cybench.util.optuna_hyper_opt][INFO] - Trial 9 finished | val MSE=3.9105 | E*=None
+[2026-12-29 17:37:31,369][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:31,939][cybench.util.optuna_hyper_opt][INFO] - Trial 10: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:31,940][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:32,007][cybench.util.optuna_hyper_opt][INFO] - Trial 10 finished | val MSE=2.8484 | E*=None
+[2026-12-29 17:37:32,068][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:32,305][cybench.util.optuna_hyper_opt][INFO] - Trial 11: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:32,306][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:32,402][cybench.util.optuna_hyper_opt][INFO] - Trial 11 finished | val MSE=3.8220 | E*=None
+[2026-12-29 17:37:32,461][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:32,879][cybench.util.optuna_hyper_opt][INFO] - Trial 12: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:32,880][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:32,905][cybench.util.optuna_hyper_opt][INFO] - Trial 12 finished | val MSE=3.6473 | E*=None
+[2026-12-29 17:37:32,963][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:33,438][cybench.util.optuna_hyper_opt][INFO] - Trial 13: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:33,440][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:33,513][cybench.util.optuna_hyper_opt][INFO] - Trial 13 finished | val MSE=3.2738 | E*=None
+[2026-12-29 17:37:33,570][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:33,696][cybench.util.optuna_hyper_opt][INFO] - Trial 14: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:33,697][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:33,746][cybench.util.optuna_hyper_opt][INFO] - Trial 14 finished | val MSE=3.7597 | E*=None
+[2026-12-29 17:37:33,803][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:33,986][cybench.util.optuna_hyper_opt][INFO] - Trial 15: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:33,987][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:34,073][cybench.util.optuna_hyper_opt][INFO] - Trial 15 finished | val MSE=3.3875 | E*=None
+[2026-12-29 17:37:34,131][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:34,700][cybench.util.optuna_hyper_opt][INFO] - Trial 16: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:34,701][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:34,810][cybench.util.optuna_hyper_opt][INFO] - Trial 16 finished | val MSE=3.5412 | E*=None
+[2026-12-29 17:37:34,867][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:35,454][cybench.util.optuna_hyper_opt][INFO] - Trial 17: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:35,455][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:35,701][cybench.util.optuna_hyper_opt][INFO] - Trial 17 finished | val MSE=3.2484 | E*=None
+[2026-12-29 17:37:35,760][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:35,860][cybench.util.optuna_hyper_opt][INFO] - Trial 18: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:35,862][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:35,910][cybench.util.optuna_hyper_opt][INFO] - Trial 18 finished | val MSE=4.1871 | E*=None
+[2026-12-29 17:37:35,967][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:36,536][cybench.util.optuna_hyper_opt][INFO] - Trial 19: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:36,537][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:36,591][cybench.util.optuna_hyper_opt][INFO] - Trial 19 finished | val MSE=2.9607 | E*=None
+[2026-12-29 17:37:36,648][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:37,191][cybench.util.optuna_hyper_opt][INFO] - Trial 20: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:37,192][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:37,330][cybench.util.optuna_hyper_opt][INFO] - Trial 20 finished | val MSE=3.3221 | E*=None
+[2026-12-29 17:37:37,388][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:37,993][cybench.util.optuna_hyper_opt][INFO] - Trial 21: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:37,994][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:38,140][cybench.util.optuna_hyper_opt][INFO] - Trial 21 finished | val MSE=3.1430 | E*=None
+[2026-12-29 17:37:38,260][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:38,826][cybench.util.optuna_hyper_opt][INFO] - Trial 22: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:38,827][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:39,095][cybench.util.optuna_hyper_opt][INFO] - Trial 22 finished | val MSE=3.0748 | E*=None
+[2026-12-29 17:37:39,153][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:39,569][cybench.util.optuna_hyper_opt][INFO] - Trial 23: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:39,570][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:39,621][cybench.util.optuna_hyper_opt][INFO] - Trial 23 finished | val MSE=3.3289 | E*=None
+[2026-12-29 17:37:39,679][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:40,096][cybench.util.optuna_hyper_opt][INFO] - Trial 24: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:40,097][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:40,199][cybench.util.optuna_hyper_opt][INFO] - Trial 24 finished | val MSE=3.1134 | E*=None
+[2026-12-29 17:37:40,260][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:40,930][cybench.util.optuna_hyper_opt][INFO] - Trial 25: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:40,931][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:40,963][cybench.util.optuna_hyper_opt][INFO] - Trial 25 finished | val MSE=2.8352 | E*=None
+[2026-12-29 17:37:41,029][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:41,644][cybench.util.optuna_hyper_opt][INFO] - Trial 26: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:41,645][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:41,678][cybench.util.optuna_hyper_opt][INFO] - Trial 26 finished | val MSE=2.8554 | E*=None
+[2026-12-29 17:37:41,773][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:42,400][cybench.util.optuna_hyper_opt][INFO] - Trial 27: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:42,401][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:42,451][cybench.util.optuna_hyper_opt][INFO] - Trial 27 finished | val MSE=3.3427 | E*=None
+[2026-12-29 17:37:42,514][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:43,114][cybench.util.optuna_hyper_opt][INFO] - Trial 28: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:43,115][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:43,152][cybench.util.optuna_hyper_opt][INFO] - Trial 28 finished | val MSE=3.2731 | E*=None
+[2026-12-29 17:37:43,280][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:43,771][cybench.util.optuna_hyper_opt][INFO] - Trial 29: training xgboost for up to 100 epochs (train [2008, 2009, 2010, 2011, 2012, 2013], val [2014, 2015])
+[2026-12-29 17:37:43,772][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:43,839][cybench.util.optuna_hyper_opt][INFO] - Trial 29 finished | val MSE=2.9598 | E*=None
+[2026-12-29 17:37:43,846][cybench.util.optuna_hyper_opt][INFO] - Optimization finished. Best trial: {'model.n_estimators': 100, 'model.max_depth': 4, 'model.learning_rate': 0.2690183843401312, 'model.subsample': 0.9251630875099626, 'model.colsample_bytree': 0.8707140904713256, 'model.colsample_bylevel': 0.9644691434724209, 'model.min_child_weight': 10, 'model.gamma': 0.716498311202, 'model.reg_alpha': 1.6865437038611801, 'model.reg_lambda': 3.0890065295625974e-06, 'feature_selection.k': 130}
+[2026-12-29 17:37:43,858][cybench.util.optuna_hyper_opt][INFO] - Optimal feature selection saved to: /Users/raisa/Documents/crop-yield-precision-agriculture/reproduction_2/paper_B_CYBench/output/maize_NL_xgboost_screening_mrmr/maize_NL_xgboost_screening_eos_20261229_173725/2016_2017_2018_2019_2020/optimal_feature_selection.yaml
+[2026-12-29 17:37:43,858][cybench.util.optuna_hyper_opt][INFO] - Optimal model config saved to: /Users/raisa/Documents/crop-yield-precision-agriculture/reproduction_2/paper_B_CYBench/output/maize_NL_xgboost_screening_mrmr/maize_NL_xgboost_screening_eos_20261229_173725/2016_2017_2018_2019_2020/optimal_model.yaml
+[2026-12-29 17:37:43,873][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 17:37:44,454][__main__][INFO] - Final mRMR at origin | k=130 | selected 130 features | train years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]
+[2026-12-29 17:37:44,454][__main__][INFO] - Train final model on 84 datapoints (years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015])
+[2026-12-29 17:37:44,455][cybench.models.gradient_boosting_models][INFO] - Initialized xgboost
+[2026-12-29 17:37:44,500][__main__][INFO] - Split [2016, 2017, 2018, 2019, 2020] (seed 42) finished with metrics: {'normalized_rmse': 23.3157, 'mse': 6.6063, 'mape': 0.2241, 'r2': -0.3694}
+[2026-12-29 17:37:44,500][__main__][INFO] - Split [2016, 2017, 2018, 2019, 2020] (seed 42) report metrics: region-year r=-0.33 R²=-0.37 NRMSE=0.23 | spatial r(med/yr)=-0.11 agg r=-0.16 | temporal r(med/reg)=-0.50 agg r=-0.74 | anomaly r(med/reg)=-0.50 pooled r=-0.18

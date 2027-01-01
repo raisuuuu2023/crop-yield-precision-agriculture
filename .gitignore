@@ -10,3 +10,8 @@ venv/
 
 data/raw/
 data/large/
+# Raw CY-Bench experiment outputs
+/reproduction_2/paper_B_CYBench/output/
+
+# Raw CY-Bench experiment outputs
+/reproduction_2/paper_B_CYBench/output/

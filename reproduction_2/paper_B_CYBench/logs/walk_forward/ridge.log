@@ -1,0 +1,42 @@
+[2026-12-29 16:14:41,363][__main__][INFO] - === Create Datasets ===
+[2026-12-29 16:14:41,366][__main__][INFO] - Normalizer fit years (screening train+val): [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]
+[2026-12-29 16:14:41,376][cybench.datasets.data_factory][INFO] - Removed 3/129 yield samples for maize/NL due to quality flags (flag_yield_outlier).
+[2026-12-29 16:14:41,945][cybench.datasets.data_factory][INFO] - Fitting normalizer on years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015] (excluding screening test block)
+[2026-12-29 16:14:41,978][__main__][INFO] - Dataset years: [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020]
+[2026-12-29 16:14:41,978][__main__][INFO] - Prediction horizon (end_of_sequence): eos → tag eos
+[2026-12-29 16:14:41,980][__main__][INFO] - Walk-forward phase | frozen artifacts from /Users/raisa/Documents/crop-yield-precision-agriculture/reproduction_2/paper_B_CYBench/output/maize_NL_ridge_screening_mrmr/maize_NL_ridge_screening_eos_20261229_160944/2016_2017_2018_2019_2020 | E*=None
+[2026-12-29 16:14:41,980][__main__][INFO] - == Split Test: [2016] ==
+[2026-12-29 16:14:42,007][cybench.util.feature_selection][INFO] - Dropped 4 zero-variance feature(s) before mRMR (e.g. cum_gdd_max_8, gdd_sum_8, drainage_class_2, drainage_class_6).
+[2026-12-29 16:14:42,117][__main__][INFO] - Final mRMR at origin | k=10 | selected 10 features | train years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]
+[2026-12-29 16:14:42,117][__main__][INFO] - Train final model on 84 datapoints (years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015])
+[2026-12-29 16:14:42,120][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:14:42,135][__main__][INFO] - Split [2016] (seed 42) finished with metrics: {'normalized_rmse': 30.7676, 'mse': 12.1681, 'mape': 0.2761, 'r2': -2.0027}
+[2026-12-29 16:14:42,135][__main__][INFO] - Split [2016] (seed 42) report metrics: region-year r=-0.58 R²=-2.00 NRMSE=0.31 | spatial r(med/yr)=-0.58 agg r=-0.58 | temporal r(med/reg)=nan agg r=nan | anomaly r(med/reg)=nan pooled r=nan
+[2026-12-29 16:14:42,137][__main__][INFO] - == Split Test: [2017] ==
+[2026-12-29 16:14:42,195][cybench.util.feature_selection][INFO] - Dropped 2 zero-variance feature(s) before mRMR (e.g. drainage_class_2, drainage_class_6).
+[2026-12-29 16:14:42,368][__main__][INFO] - Final mRMR at origin | k=10 | selected 10 features | train years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016]
+[2026-12-29 16:14:42,369][__main__][INFO] - Train final model on 92 datapoints (years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016])
+[2026-12-29 16:14:42,371][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:14:42,382][__main__][INFO] - Split [2017] (seed 42) finished with metrics: {'normalized_rmse': 17.0243, 'mse': 4.8444, 'mape': 0.1509, 'r2': -3.8484}
+[2026-12-29 16:14:42,382][__main__][INFO] - Split [2017] (seed 42) report metrics: region-year r=0.53 R²=-3.85 NRMSE=0.17 | spatial r(med/yr)=0.53 agg r=0.53 | temporal r(med/reg)=nan agg r=nan | anomaly r(med/reg)=nan pooled r=nan
+[2026-12-29 16:14:42,383][__main__][INFO] - == Split Test: [2018] ==
+[2026-12-29 16:14:42,434][cybench.util.feature_selection][INFO] - Dropped 2 zero-variance feature(s) before mRMR (e.g. drainage_class_2, drainage_class_6).
+[2026-12-29 16:14:42,622][__main__][INFO] - Final mRMR at origin | k=10 | selected 10 features | train years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017]
+[2026-12-29 16:14:42,623][__main__][INFO] - Train final model on 99 datapoints (years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017])
+[2026-12-29 16:14:42,624][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:14:42,632][__main__][INFO] - Split [2018] (seed 42) finished with metrics: {'normalized_rmse': 26.7531, 'mse': 6.5961, 'mape': 0.2539, 'r2': -3.3974}
+[2026-12-29 16:14:42,633][__main__][INFO] - Split [2018] (seed 42) report metrics: region-year r=-0.76 R²=-3.40 NRMSE=0.27 | spatial r(med/yr)=-0.76 agg r=-0.76 | temporal r(med/reg)=nan agg r=nan | anomaly r(med/reg)=nan pooled r=nan
+[2026-12-29 16:14:42,634][__main__][INFO] - == Split Test: [2019] ==
+[2026-12-29 16:14:42,759][cybench.util.feature_selection][INFO] - Dropped 2 zero-variance feature(s) before mRMR (e.g. drainage_class_2, drainage_class_6).
+[2026-12-29 16:14:42,880][__main__][INFO] - Final mRMR at origin | k=10 | selected 10 features | train years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018]
+[2026-12-29 16:14:42,880][__main__][INFO] - Train final model on 108 datapoints (years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018])
+[2026-12-29 16:14:42,881][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:14:42,889][__main__][INFO] - Split [2019] (seed 42) finished with metrics: {'normalized_rmse': 26.1017, 'mse': 8.2288, 'mape': 0.271, 'r2': -0.4299}
+[2026-12-29 16:14:42,889][__main__][INFO] - Split [2019] (seed 42) report metrics: region-year r=-0.71 R²=-0.43 NRMSE=0.26 | spatial r(med/yr)=-0.71 agg r=-0.71 | temporal r(med/reg)=nan agg r=nan | anomaly r(med/reg)=nan pooled r=nan
+[2026-12-29 16:14:42,892][__main__][INFO] - == Split Test: [2020] ==
+[2026-12-29 16:14:42,936][cybench.util.feature_selection][INFO] - Dropped 2 zero-variance feature(s) before mRMR (e.g. drainage_class_2, drainage_class_6).
+[2026-12-29 16:14:43,041][__main__][INFO] - Final mRMR at origin | k=10 | selected 10 features | train years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019]
+[2026-12-29 16:14:43,041][__main__][INFO] - Train final model on 118 datapoints (years [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019])
+[2026-12-29 16:14:43,043][cybench.models.sklearn_models][INFO] - Initialized ridge
+[2026-12-29 16:14:43,055][__main__][INFO] - Split [2020] (seed 42) finished with metrics: {'normalized_rmse': 30.4245, 'mse': 10.573, 'mape': 0.2874, 'r2': -0.807}
+[2026-12-29 16:14:43,055][__main__][INFO] - Split [2020] (seed 42) report metrics: region-year r=-0.64 R²=-0.81 NRMSE=0.30 | spatial r(med/yr)=-0.64 agg r=-0.64 | temporal r(med/reg)=nan agg r=nan | anomaly r(med/reg)=nan pooled r=nan
